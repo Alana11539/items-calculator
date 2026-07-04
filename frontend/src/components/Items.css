@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.form-box {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.783);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px lightgray;
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: rgb(4, 193, 214);
+}
+
+.form-box label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: rgb(61, 178, 228);
+}
+
+.form-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  color: rgb(184, 223, 227);
+}
+
+.form-box button {
+  width: 100%;
+  padding: 10px;
+  background: rgb(65, 182, 225);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.form-box button:hover {
+  background: #115e7e;
+}
+
+.form-box h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background: #f0f0f0;
+}
+
+.calculate-btn {
+  background: green;
+}
+
+.calculate-btn:hover {
+  background: darkgreen;
+}

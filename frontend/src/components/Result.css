@@ -1,0 +1,33 @@
+.result-box {
+  width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px lightgray;
+}
+
+.result-box h2 {
+  text-align: center;
+  color: rgb(61, 206, 228);
+  margin-bottom: 20px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-item span {
+  font-weight: 500;
+}
+
+.result-item strong {
+  color: green;
+}
